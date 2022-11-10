@@ -1,4 +1,4 @@
-# Welcome to the Korangar Wiki!
+# Korangar Wiki
 
 ### 📖 Index
 Here you can find information about the following topics:
