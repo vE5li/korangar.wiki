@@ -7,7 +7,7 @@ Here you can find information about the following topics:
 - [[Troubleshooting|Troubleshooting]]
 - [[Contributing|Contributing]]
 
-### 🗣️ Staying up to date
+### 📅 Staying up to date
 I have created a [Discord server](https://discord.gg/2CqRZsvKja) where I regularly post updates about the progress of development. I try to commit at least a little something every day.
 
 ### ❓ Questions
