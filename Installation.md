@@ -1,13 +1,12 @@
 # Requirements
 
-There are two basic requirements that you will need on any platform:
-- Cargo (Rust compiler)
-- Vulkan
-
-Cargo can best be installed and managed through [Rustup](https://rustup.rs/).
-You can download Vulkan for every major platform [here](https://vulkan.lunarg.com/sdk/home).
+### 🦀 Cargo
+Cargo (the Rust compiler) can best be installed and managed through [Rustup](https://rustup.rs/).
 
 Note that Korangar requires Rust nightly to compile. If you need help configuring Rustup accordingly, please read [this stackoverflow issue](https://stackoverflow.com/questions/58226545/how-to-switch-between-rust-toolchains).
+
+### 🌋 Vulkan
+You can download Vulkan for every major platform [here](https://vulkan.lunarg.com/sdk/home).
 
 # OS-specific
 
