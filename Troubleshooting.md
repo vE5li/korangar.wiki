@@ -4,7 +4,7 @@ Here is a list of issues that are well known and how to fix them.
 ### 🧊 Client freezes after clicking the login button
 This is a server side issue that can usually be fixed by just closing the client and trying again. If this keeps happening please send me a message on [Discord](https://discord.gg/2CqRZsvKja).
 
-### 🛜 Map server currently unavailable
+### 🗺️ Map server currently unavailable
 This is also a server side issue but sadly it can't be fixed by just trying again. If you see this message please send me a message on [Discord](https://discord.gg/2CqRZsvKja).
 
 ### 🍎 MacOS-specific crash
