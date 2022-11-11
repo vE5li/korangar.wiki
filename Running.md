@@ -18,7 +18,7 @@ You can also tell Korangar to connect to a server on your local machine by enabl
 If everything starts correctly, you should see a window prompting you for a username and a password. You can create a new user by entering your desired username with the suffix `_m` or `_f` (for `male` and `female` respectively) and your desired password. _Hint_: remember to remove the `_*` suffix the next time you want to log in to your account.
 
 ### ⚠️  Important disclaimer
-Please don't use any of your usual credentials as I will be able to see them in the database. They will also be saved in **plain text** in the client folder if you tick the boxes during login.
+Please don't use any of your usual credentials as I will be able to see them in the database. They will also be saved in _**plain text**_ in the client folder if you tick the boxes during login.
 
 ### 🫀 Creating a character
 After logging in, you will be able to create a new character. If the character creation fails, it might be because you are using invalid characters in the name (e.g. `_`).
