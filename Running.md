@@ -20,7 +20,7 @@ If everything starts correctly, you should see a window prompting you for a user
 ### ⚠️  Important disclaimer
 Please don't use any of your usual credentials as I will be able to see them in the database. They will also be saved in **plain text** in the client folder if you tick the boxes during login.
 
-# Create a character
+### 🥷 Creating a character
 After logging in, you will be able to create a new character. If the character creation fails, it might be because you are using invalid characters in the name (e.g. `_`).
 
 # Keybindings
