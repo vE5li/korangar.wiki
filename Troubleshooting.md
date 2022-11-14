@@ -14,9 +14,6 @@ On MacOS you might see this error when trying to start the client:
 
 This is a temporary issue and as such I suggest a temporary workaround. In the geometry renderers (inside `src/graphics/renderers/*/geometry/mod.rs`) there is a constant called `TEXTURE_COUNT`. Bring that value down to `16` (or whatever your `max_supported` is) and also update constant in `fragment_shader.glsl`. The downside is that some textures will be messed up but at least you can run the client.
 
-### ⌨️ Backspace not working for text input fields
-I don't know if this is related to the OS or to the keyboard layout but for some people backspace does not remove any characters. Sadly I don't have a workaround for this as of now.
-
 ### 💀 `assertion failed: byte_stream.is_empty()`
 If you see this message, there is really nothing I can do for you. You basically moved your character to an area where an NPC or similar could not be loaded. Delete your character and move on.
 
