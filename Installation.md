@@ -36,13 +36,13 @@ There are extensive tools for debugging implemented in the client. To enable the
 
 ```cargo build --release --features debug```
 
-If you are using a terminal that supports unicode characters, you might want to enable this feature for some nicer terminal output:
-
-```cargo build --release --features "debug unicode"```
-
 There is also a tool for debugging the packets sent between server and client. To enable it, simply change `debug` to `debug_network` as such:
 
 ```cargo build --release --features debug_network```
+
+If you are using a terminal that supports unicode characters, you might want to enable this feature for some nicer terminal output:
+
+```cargo build --release --features "debug unicode"```
 
 # Running
 
