@@ -7,4 +7,4 @@ I have created [some issues](https://github.com/vE5li/korangar/issues?q=is%3Aiss
 Although there are no Tickets regarding this, Korangar is severely lacking when it comes to tests of any sort. I wouldn't expect anyone to actually write tests but if you want to I definitely won't complain :)
 
 ### 📝 Style
-The entire project is formatted using [Rustfmt](https://github.com/rust-lang/rustfmt). Other than that I don't have any specific rules on coding style but I would like to keep the look of the code consistent.
+The entire project is formatted using [Rustfmt](https://github.com/rust-lang/rustfmt). Additionally, please make sure that all commit messages start with a capital letter. Other than that I don't have any specific rules on coding style but I would like to keep the look of the code consistent.
