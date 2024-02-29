@@ -15,12 +15,17 @@ On Linux you can likely install Vulkan through your package manager, which will 
 
 ### 🪟 Notes on Windows
 On Windows you will need the following additional dependencies to be installed:
-- Make
+- CMake
 - Ninja
 - Git
 - Python3
 
 I would highly recommend installing these through a package manager like `choco` or `scoop`, since it saves you a lot of manual configuration.
+
+e.g.:
+```powershell
+choco install ninja python3 git cmake --installargs 'ADD_CMAKE_TO_PATH=System'
+```
 
 ### 🍎 Notes on MacOS
 _None_
