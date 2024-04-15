@@ -2,6 +2,9 @@
 In order to run the client, you will need to get the `data.grf` and `rdata.grf` from the official kRO client. Place them both inside the `korangar` directory (`korangar/korangar`) and start the client using the commands shown in the [[Installation|Installation]] section, swapping out `build` for `run`. For example:
 
 ```cargo run --release --features debug```
+
+##### Note: As of now, you need to run the client from `korangar/korangar` so it can find the relevant files.
+
 # Game servers
 
 ### 🔓 Remote server
