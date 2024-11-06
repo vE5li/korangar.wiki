@@ -1,6 +1,6 @@
 # Developing
 
-### ⚠️ Important Disclaimer
+### ***Important Disclaimer***
 Korangar is purely a reverse engineering project. We _do not_ allow any code that has been taken from or inspired by GRAVITY's inellectual property.
 
 ### 🚩 Issues
